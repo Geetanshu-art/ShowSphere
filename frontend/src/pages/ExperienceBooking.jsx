@@ -52,7 +52,7 @@ export default function ExperienceBooking({
       setError("");
 
       const response = await fetch(
-        "http://localhost:5000/api/experience-bookings",
+        "https://showsphere-24hl.onrender.com/api/experience-bookings",
         {
           method: "POST",
           headers: {

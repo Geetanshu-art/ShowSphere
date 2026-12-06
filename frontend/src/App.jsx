@@ -56,7 +56,7 @@ export default function App() {
   );
 
   useEffect(() => {
-    fetch("http://localhost:5000/api/movies")
+    fetch("https://showsphere-24hl.onrender.com/api/movies")
       .then((res) => {
         if (!res.ok) {
           throw new Error("Unable to fetch movies");

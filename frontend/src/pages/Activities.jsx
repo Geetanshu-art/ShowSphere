@@ -134,3 +134,4 @@ export default function Activities({ onBack, onBook }) {
     </main>
   );
 }
+             

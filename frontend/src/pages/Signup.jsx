@@ -16,7 +16,7 @@ export default function Signup({ onBack, onSignup, onLogin }) {
 
     try {
       const response = await fetch(
-        "http://localhost:5000/api/auth/signup",
+        "https://showsphere-24hl.onrender.com/api/auth/signup",
         {
           method: "POST",
           headers: {

@@ -49,7 +49,7 @@ export default function Booking({ movie, onBack, token }) {
         });
 
         const response = await fetch(
-          `http://localhost:5000/api/bookings/seats?${params.toString()}`
+          `https://showsphere-24hl.onrender.com/api/bookings/seats?${params.toString()}`
         );
 
         const data = await response.json();
@@ -106,7 +106,7 @@ export default function Booking({ movie, onBack, token }) {
 
     try {
       const response = await fetch(
-        "http://localhost:5000/api/bookings",
+        "https://showsphere-24hl.onrender.com/api/bookings",
         {
           method: "POST",
           headers: {

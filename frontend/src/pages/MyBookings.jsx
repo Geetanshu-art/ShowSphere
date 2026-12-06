@@ -26,8 +26,8 @@ export default function MyBookings({ onBack, token }) {
       };
 
       const [movieResponse, experienceResponse] = await Promise.all([
-        fetch("http://localhost:5000/api/bookings", { headers }),
-        fetch("http://localhost:5000/api/experience-bookings", { headers })
+        fetch("https://showsphere-24hl.onrender.com/api/bookings", { headers }),
+        fetch("https://showsphere-24hl.onrender.com/api/experience-bookings", { headers })
       ]);
 
       const movieData = await movieResponse.json();
@@ -89,7 +89,7 @@ export default function MyBookings({ onBack, token }) {
           : "experience-bookings";
 
       const response = await fetch(
-        `http://localhost:5000/api/${endpoint}/${booking._id}/cancel`,
+        `https://showsphere-24hl.onrender.com/api/${endpoint}/${booking._id}/cancel`,
         {
           method: "PUT",
           headers: {
